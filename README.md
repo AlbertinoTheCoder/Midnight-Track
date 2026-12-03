@@ -4,9 +4,9 @@
 
 ### Keep the train alive.
 
-[![Watch the Midnight Track cinematic trailer](docs/media/midnight-track-cover.jpg)](docs/media/midnight-track-trailer.mp4?raw=true)
+[![Watch the Midnight Track cinematic trailer](docs/media/midnight-track-cover.jpg)](https://albertinothecoder.github.io/Midnight-Track/)
 
-**[Watch the 22-second trailer · 1080p60](docs/media/midnight-track-trailer.mp4?raw=true)**
+**[Watch the 22-second trailer · 1080p60](https://albertinothecoder.github.io/Midnight-Track/)**
 
 </div>
 
